@@ -8,7 +8,7 @@ from data import ROOT
 
 _no = ROOT / "student_no.txt"
 OUT = ROOT.parent / f"NLBSE24_Proje_{_no.read_text().strip() if _no.exists() else 'XXXXXXXXXX'}.zip"
-SKIP_DIRS = {".cache", "__pycache__", ".venv", "archive"}
+SKIP_DIRS = {".git", ".cache", "__pycache__", ".venv", "archive"}
 SKIP_FILES = {".DS_Store", "proposal.html", "run_all.log"}
 
 
