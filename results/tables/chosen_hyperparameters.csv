@@ -1,0 +1,166 @@
+model,protocol,repo,seed,C,lr,wordNgrams
+TF-IDF + LR,lopo,bitcoin/bitcoin,42,100.0,,
+TF-IDF + LR,lopo,bitcoin/bitcoin,43,100.0,,
+TF-IDF + LR,lopo,bitcoin/bitcoin,44,10.0,,
+TF-IDF + LR,lopo,bitcoin/bitcoin,45,10.0,,
+TF-IDF + LR,lopo,bitcoin/bitcoin,46,100.0,,
+TF-IDF + LR,lopo,facebook/react,42,100.0,,
+TF-IDF + LR,lopo,facebook/react,43,10.0,,
+TF-IDF + LR,lopo,facebook/react,44,100.0,,
+TF-IDF + LR,lopo,facebook/react,45,100.0,,
+TF-IDF + LR,lopo,facebook/react,46,10.0,,
+TF-IDF + LR,lopo,microsoft/vscode,42,10.0,,
+TF-IDF + LR,lopo,microsoft/vscode,43,100.0,,
+TF-IDF + LR,lopo,microsoft/vscode,44,100.0,,
+TF-IDF + LR,lopo,microsoft/vscode,45,100.0,,
+TF-IDF + LR,lopo,microsoft/vscode,46,10.0,,
+TF-IDF + LR,lopo,opencv/opencv,42,100.0,,
+TF-IDF + LR,lopo,opencv/opencv,43,100.0,,
+TF-IDF + LR,lopo,opencv/opencv,44,10.0,,
+TF-IDF + LR,lopo,opencv/opencv,45,10.0,,
+TF-IDF + LR,lopo,opencv/opencv,46,10.0,,
+TF-IDF + LR,lopo,tensorflow/tensorflow,42,100.0,,
+TF-IDF + LR,lopo,tensorflow/tensorflow,43,10.0,,
+TF-IDF + LR,lopo,tensorflow/tensorflow,44,100.0,,
+TF-IDF + LR,lopo,tensorflow/tensorflow,45,100.0,,
+TF-IDF + LR,lopo,tensorflow/tensorflow,46,10.0,,
+TF-IDF + LR,pooled,all,42,10.0,,
+TF-IDF + LR,pooled,all,43,10.0,,
+TF-IDF + LR,pooled,all,44,10.0,,
+TF-IDF + LR,pooled,all,45,10.0,,
+TF-IDF + LR,pooled,all,46,10.0,,
+TF-IDF + LR,within,bitcoin/bitcoin,42,10.0,,
+TF-IDF + LR,within,bitcoin/bitcoin,43,10.0,,
+TF-IDF + LR,within,bitcoin/bitcoin,44,100.0,,
+TF-IDF + LR,within,bitcoin/bitcoin,45,1.0,,
+TF-IDF + LR,within,bitcoin/bitcoin,46,10.0,,
+TF-IDF + LR,within,facebook/react,42,10.0,,
+TF-IDF + LR,within,facebook/react,43,100.0,,
+TF-IDF + LR,within,facebook/react,44,100.0,,
+TF-IDF + LR,within,facebook/react,45,100.0,,
+TF-IDF + LR,within,facebook/react,46,100.0,,
+TF-IDF + LR,within,microsoft/vscode,42,10.0,,
+TF-IDF + LR,within,microsoft/vscode,43,10.0,,
+TF-IDF + LR,within,microsoft/vscode,44,10.0,,
+TF-IDF + LR,within,microsoft/vscode,45,10.0,,
+TF-IDF + LR,within,microsoft/vscode,46,10.0,,
+TF-IDF + LR,within,opencv/opencv,42,100.0,,
+TF-IDF + LR,within,opencv/opencv,43,10.0,,
+TF-IDF + LR,within,opencv/opencv,44,10.0,,
+TF-IDF + LR,within,opencv/opencv,45,10.0,,
+TF-IDF + LR,within,opencv/opencv,46,100.0,,
+TF-IDF + LR,within,tensorflow/tensorflow,42,10.0,,
+TF-IDF + LR,within,tensorflow/tensorflow,43,100.0,,
+TF-IDF + LR,within,tensorflow/tensorflow,44,10.0,,
+TF-IDF + LR,within,tensorflow/tensorflow,45,10.0,,
+TF-IDF + LR,within,tensorflow/tensorflow,46,100.0,,
+TF-IDF + SVM,lopo,bitcoin/bitcoin,42,1.0,,
+TF-IDF + SVM,lopo,bitcoin/bitcoin,43,1.0,,
+TF-IDF + SVM,lopo,bitcoin/bitcoin,44,10.0,,
+TF-IDF + SVM,lopo,bitcoin/bitcoin,45,1.0,,
+TF-IDF + SVM,lopo,bitcoin/bitcoin,46,1.0,,
+TF-IDF + SVM,lopo,facebook/react,42,1.0,,
+TF-IDF + SVM,lopo,facebook/react,43,1.0,,
+TF-IDF + SVM,lopo,facebook/react,44,1.0,,
+TF-IDF + SVM,lopo,facebook/react,45,1.0,,
+TF-IDF + SVM,lopo,facebook/react,46,10.0,,
+TF-IDF + SVM,lopo,microsoft/vscode,42,1.0,,
+TF-IDF + SVM,lopo,microsoft/vscode,43,1.0,,
+TF-IDF + SVM,lopo,microsoft/vscode,44,1.0,,
+TF-IDF + SVM,lopo,microsoft/vscode,45,10.0,,
+TF-IDF + SVM,lopo,microsoft/vscode,46,1.0,,
+TF-IDF + SVM,lopo,opencv/opencv,42,1.0,,
+TF-IDF + SVM,lopo,opencv/opencv,43,10.0,,
+TF-IDF + SVM,lopo,opencv/opencv,44,1.0,,
+TF-IDF + SVM,lopo,opencv/opencv,45,1.0,,
+TF-IDF + SVM,lopo,opencv/opencv,46,1.0,,
+TF-IDF + SVM,lopo,tensorflow/tensorflow,42,1.0,,
+TF-IDF + SVM,lopo,tensorflow/tensorflow,43,1.0,,
+TF-IDF + SVM,lopo,tensorflow/tensorflow,44,1.0,,
+TF-IDF + SVM,lopo,tensorflow/tensorflow,45,1.0,,
+TF-IDF + SVM,lopo,tensorflow/tensorflow,46,1.0,,
+TF-IDF + SVM,pooled,all,42,1.0,,
+TF-IDF + SVM,pooled,all,43,1.0,,
+TF-IDF + SVM,pooled,all,44,1.0,,
+TF-IDF + SVM,pooled,all,45,1.0,,
+TF-IDF + SVM,pooled,all,46,1.0,,
+TF-IDF + SVM,within,bitcoin/bitcoin,42,1.0,,
+TF-IDF + SVM,within,bitcoin/bitcoin,43,1.0,,
+TF-IDF + SVM,within,bitcoin/bitcoin,44,1.0,,
+TF-IDF + SVM,within,bitcoin/bitcoin,45,1.0,,
+TF-IDF + SVM,within,bitcoin/bitcoin,46,1.0,,
+TF-IDF + SVM,within,facebook/react,42,1.0,,
+TF-IDF + SVM,within,facebook/react,43,1.0,,
+TF-IDF + SVM,within,facebook/react,44,10.0,,
+TF-IDF + SVM,within,facebook/react,45,10.0,,
+TF-IDF + SVM,within,facebook/react,46,10.0,,
+TF-IDF + SVM,within,microsoft/vscode,42,1.0,,
+TF-IDF + SVM,within,microsoft/vscode,43,1.0,,
+TF-IDF + SVM,within,microsoft/vscode,44,1.0,,
+TF-IDF + SVM,within,microsoft/vscode,45,10.0,,
+TF-IDF + SVM,within,microsoft/vscode,46,1.0,,
+TF-IDF + SVM,within,opencv/opencv,42,1.0,,
+TF-IDF + SVM,within,opencv/opencv,43,10.0,,
+TF-IDF + SVM,within,opencv/opencv,44,1.0,,
+TF-IDF + SVM,within,opencv/opencv,45,1.0,,
+TF-IDF + SVM,within,opencv/opencv,46,10.0,,
+TF-IDF + SVM,within,tensorflow/tensorflow,42,0.1,,
+TF-IDF + SVM,within,tensorflow/tensorflow,43,1.0,,
+TF-IDF + SVM,within,tensorflow/tensorflow,44,1.0,,
+TF-IDF + SVM,within,tensorflow/tensorflow,45,0.1,,
+TF-IDF + SVM,within,tensorflow/tensorflow,46,1.0,,
+fastText,lopo,bitcoin/bitcoin,42,,0.1,2.0
+fastText,lopo,bitcoin/bitcoin,43,,0.1,2.0
+fastText,lopo,bitcoin/bitcoin,44,,0.5,2.0
+fastText,lopo,bitcoin/bitcoin,45,,0.1,2.0
+fastText,lopo,bitcoin/bitcoin,46,,0.1,2.0
+fastText,lopo,facebook/react,42,,0.1,2.0
+fastText,lopo,facebook/react,43,,0.1,2.0
+fastText,lopo,facebook/react,44,,0.1,2.0
+fastText,lopo,facebook/react,45,,0.1,2.0
+fastText,lopo,facebook/react,46,,0.1,2.0
+fastText,lopo,microsoft/vscode,42,,0.5,2.0
+fastText,lopo,microsoft/vscode,43,,0.1,2.0
+fastText,lopo,microsoft/vscode,44,,0.5,2.0
+fastText,lopo,microsoft/vscode,45,,0.1,2.0
+fastText,lopo,microsoft/vscode,46,,0.1,2.0
+fastText,lopo,opencv/opencv,42,,0.5,2.0
+fastText,lopo,opencv/opencv,43,,0.1,2.0
+fastText,lopo,opencv/opencv,44,,0.1,2.0
+fastText,lopo,opencv/opencv,45,,0.1,2.0
+fastText,lopo,opencv/opencv,46,,0.5,2.0
+fastText,lopo,tensorflow/tensorflow,42,,0.5,2.0
+fastText,lopo,tensorflow/tensorflow,43,,0.1,2.0
+fastText,lopo,tensorflow/tensorflow,44,,0.1,2.0
+fastText,lopo,tensorflow/tensorflow,45,,0.1,2.0
+fastText,lopo,tensorflow/tensorflow,46,,0.1,2.0
+fastText,pooled,all,42,,0.1,1.0
+fastText,pooled,all,43,,0.1,2.0
+fastText,pooled,all,44,,0.1,2.0
+fastText,pooled,all,45,,0.1,2.0
+fastText,pooled,all,46,,0.1,2.0
+fastText,within,bitcoin/bitcoin,42,,0.5,2.0
+fastText,within,bitcoin/bitcoin,43,,0.5,2.0
+fastText,within,bitcoin/bitcoin,44,,0.5,2.0
+fastText,within,bitcoin/bitcoin,45,,0.5,2.0
+fastText,within,bitcoin/bitcoin,46,,0.5,2.0
+fastText,within,facebook/react,42,,0.5,2.0
+fastText,within,facebook/react,43,,0.5,2.0
+fastText,within,facebook/react,44,,0.5,2.0
+fastText,within,facebook/react,45,,0.5,2.0
+fastText,within,facebook/react,46,,0.5,2.0
+fastText,within,microsoft/vscode,42,,0.1,2.0
+fastText,within,microsoft/vscode,43,,0.5,2.0
+fastText,within,microsoft/vscode,44,,0.5,2.0
+fastText,within,microsoft/vscode,45,,0.1,2.0
+fastText,within,microsoft/vscode,46,,0.5,2.0
+fastText,within,opencv/opencv,42,,0.5,2.0
+fastText,within,opencv/opencv,43,,0.5,2.0
+fastText,within,opencv/opencv,44,,0.5,2.0
+fastText,within,opencv/opencv,45,,0.5,2.0
+fastText,within,opencv/opencv,46,,0.5,2.0
+fastText,within,tensorflow/tensorflow,42,,0.5,2.0
+fastText,within,tensorflow/tensorflow,43,,0.5,2.0
+fastText,within,tensorflow/tensorflow,44,,0.5,2.0
+fastText,within,tensorflow/tensorflow,45,,0.5,2.0
+fastText,within,tensorflow/tensorflow,46,,0.5,2.0

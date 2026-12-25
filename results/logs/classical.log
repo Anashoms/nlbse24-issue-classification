@@ -1,0 +1,17 @@
+classical: 520 runs
+classical: 50/520
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+classical: 446 runs
+classical: 50/446
+classical: 100/446
+classical: 150/446
+classical: 200/446
+classical: 250/446
+classical: 151 runs
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+classical: 50/151
+classical: 100/151
+classical: 150/151
+classical: 151/151

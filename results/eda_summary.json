@@ -1,0 +1,80 @@
+{
+  "n_train": 1500,
+  "n_test": 1500,
+  "empty_body_train": 0,
+  "empty_body_test": 2,
+  "created_range": [
+    "2016-03-12 18:55:40",
+    "2023-09-29 12:54:33"
+  ],
+  "median_body_words": 143.0,
+  "median_title_words": 7.0,
+  "body_words_by_repo_median": {
+    "bitcoin/bitcoin": 121.0,
+    "facebook/react": 138.5,
+    "microsoft/vscode": 84.5,
+    "opencv/opencv": 152.0,
+    "tensorflow/tensorflow": 187.0
+  },
+  "body_words_by_label_median": {
+    "bug": 146.0,
+    "feature": 122.0,
+    "question": 158.5
+  },
+  "frac_body_over_200_words": 0.314,
+  "code_block_rate_by_label": {
+    "bug": 0.582,
+    "feature": 0.348,
+    "question": 0.502
+  },
+  "code_block_rate_by_repo": {
+    "bitcoin/bitcoin": 0.373,
+    "facebook/react": 0.485,
+    "microsoft/vscode": 0.31,
+    "opencv/opencv": 0.452,
+    "tensorflow/tensorflow": 0.767
+  },
+  "dup_within_train": 1,
+  "dup_within_test": 1,
+  "exact_overlap_train_test": 3,
+  "title_overlap_train_test": 21,
+  "texts_with_conflicting_labels": 1,
+  "vocab_jaccard_top1000": {
+    "bitcoin/bitcoin": {
+      "bitcoin/bitcoin": 1.0,
+      "facebook/react": 0.285,
+      "microsoft/vscode": 0.26,
+      "opencv/opencv": 0.259,
+      "tensorflow/tensorflow": 0.297
+    },
+    "facebook/react": {
+      "bitcoin/bitcoin": 0.285,
+      "facebook/react": 1.0,
+      "microsoft/vscode": 0.311,
+      "opencv/opencv": 0.219,
+      "tensorflow/tensorflow": 0.267
+    },
+    "microsoft/vscode": {
+      "bitcoin/bitcoin": 0.26,
+      "facebook/react": 0.311,
+      "microsoft/vscode": 1.0,
+      "opencv/opencv": 0.203,
+      "tensorflow/tensorflow": 0.237
+    },
+    "opencv/opencv": {
+      "bitcoin/bitcoin": 0.259,
+      "facebook/react": 0.219,
+      "microsoft/vscode": 0.203,
+      "opencv/opencv": 1.0,
+      "tensorflow/tensorflow": 0.28
+    },
+    "tensorflow/tensorflow": {
+      "bitcoin/bitcoin": 0.297,
+      "facebook/react": 0.267,
+      "microsoft/vscode": 0.237,
+      "opencv/opencv": 0.28,
+      "tensorflow/tensorflow": 1.0
+    }
+  },
+  "vocab_jaccard_offdiag_mean": 0.26180000000000003
+}

@@ -1,0 +1,17 @@
+Diagnosis of the RoBERTa configuration on the TRAINING split of bitcoin/bitcoin (255 fit / 45 validation issues, seed 42), 2026-12-25.
+First setting tried (lr 5e-5, no warm-up, early stopping patience 2) stopped after 3 epochs before learning; the official test issues were not used for this choice.
+
+lr5e-5 nowarm epoch 1 loss 1.112 val 0.424 train 0.385
+lr5e-5 nowarm epoch 2 loss 1.038 val 0.532 train 0.484
+lr5e-5 nowarm epoch 3 loss 0.966 val 0.463 train 0.49
+lr5e-5 nowarm epoch 4 loss 0.796 val 0.658 train 0.72
+lr5e-5 nowarm epoch 5 loss 0.631 val 0.635 train 0.825
+lr5e-5 nowarm epoch 6 loss 0.525 val 0.682 train 0.812
+lr2e-5 warm10 epoch 1 loss 1.103 val 0.167 train 0.167
+lr2e-5 warm10 epoch 2 loss 1.073 val 0.562 train 0.527
+lr2e-5 warm10 epoch 3 loss 0.972 val 0.601 train 0.597
+lr2e-5 warm10 epoch 4 loss 0.771 val 0.676 train 0.776
+lr2e-5 warm10 epoch 5 loss 0.598 val 0.72 train 0.846
+lr2e-5 warm10 epoch 6 loss 0.467 val 0.79 train 0.889
+lr2e-5 warm10 epoch 7 loss 0.389 val 0.841 train 0.912
+lr2e-5 warm10 epoch 8 loss 0.327 val 0.79 train 0.921

@@ -1,0 +1,10 @@
+model,protocol,macro_f1,acc,ci_lo,ci_hi
+Rule (keywords),lopo,0.4528,0.5007,0.398,0.5066
+Rule (keywords),pooled,0.4528,0.5007,0.3992,0.505
+Rule (keywords),within,0.4528,0.5007,0.3976,0.5064
+TF-IDF + LR,lopo,0.5967,0.6047,0.5415,0.6495
+TF-IDF + LR,pooled,0.7656,0.7673,0.7158,0.8116
+TF-IDF + LR,within,0.7537,0.7547,0.7045,0.8004
+TF-IDF + SVM,lopo,0.61,0.618,0.5533,0.661
+TF-IDF + SVM,pooled,0.7631,0.7653,0.7142,0.8082
+TF-IDF + SVM,within,0.7504,0.752,0.6991,0.7974

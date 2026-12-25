@@ -1,0 +1,101 @@
+protocol,model_a,model_b,repo,only_a_correct,only_b_correct,p,p_holm
+within,TF-IDF + LR,TF-IDF + SVM,bitcoin/bitcoin,2,0,0.5,1.0
+within,TF-IDF + LR,TF-IDF + SVM,facebook/react,3,1,0.625,1.0
+within,TF-IDF + LR,TF-IDF + SVM,microsoft/vscode,2,2,1.0,1.0
+within,TF-IDF + LR,TF-IDF + SVM,opencv/opencv,2,2,1.0,1.0
+within,TF-IDF + LR,TF-IDF + SVM,tensorflow/tensorflow,4,3,1.0,1.0
+within,TF-IDF + LR,fastText,bitcoin/bitcoin,41,24,0.0463534743329112,1.0
+within,TF-IDF + LR,fastText,facebook/react,19,19,1.0,1.0
+within,TF-IDF + LR,fastText,microsoft/vscode,19,21,0.8746293123804207,1.0
+within,TF-IDF + LR,fastText,opencv/opencv,38,30,0.39612484029702977,1.0
+within,TF-IDF + LR,fastText,tensorflow/tensorflow,33,19,0.07039422106706228,1.0
+within,TF-IDF + LR,SetFit,bitcoin/bitcoin,31,31,1.0,1.0
+within,TF-IDF + LR,SetFit,facebook/react,22,29,0.4010619910279374,1.0
+within,TF-IDF + LR,SetFit,microsoft/vscode,19,35,0.04022356409571669,1.0
+within,TF-IDF + LR,SetFit,opencv/opencv,33,43,0.3018724904870079,1.0
+within,TF-IDF + LR,SetFit,tensorflow/tensorflow,35,30,0.6201447650813029,1.0
+within,TF-IDF + LR,RoBERTa,bitcoin/bitcoin,30,29,1.0,1.0
+within,TF-IDF + LR,RoBERTa,facebook/react,35,20,0.05806414679240905,1.0
+within,TF-IDF + LR,RoBERTa,microsoft/vscode,20,24,0.651587827208914,1.0
+within,TF-IDF + LR,RoBERTa,opencv/opencv,36,31,0.6254068289416483,1.0
+within,TF-IDF + LR,RoBERTa,tensorflow/tensorflow,16,36,0.0077874363057435225,0.35822207006420204
+within,TF-IDF + SVM,fastText,bitcoin/bitcoin,41,26,0.08643723427347082,1.0
+within,TF-IDF + SVM,fastText,facebook/react,19,21,0.8746293123804207,1.0
+within,TF-IDF + SVM,fastText,microsoft/vscode,19,21,0.8746293123804207,1.0
+within,TF-IDF + SVM,fastText,opencv/opencv,40,32,0.40957939592707177,1.0
+within,TF-IDF + SVM,fastText,tensorflow/tensorflow,33,20,0.09837064844049181,1.0
+within,TF-IDF + SVM,SetFit,bitcoin/bitcoin,31,33,0.9006532462520334,1.0
+within,TF-IDF + SVM,SetFit,facebook/react,20,29,0.2528697301676033,1.0
+within,TF-IDF + SVM,SetFit,microsoft/vscode,18,34,0.03648340000835981,1.0
+within,TF-IDF + SVM,SetFit,opencv/opencv,31,41,0.2887842804141049,1.0
+within,TF-IDF + SVM,SetFit,tensorflow/tensorflow,32,28,0.6988834276200058,1.0
+within,TF-IDF + SVM,RoBERTa,bitcoin/bitcoin,29,30,1.0,1.0
+within,TF-IDF + SVM,RoBERTa,facebook/react,34,21,0.10478948242660333,1.0
+within,TF-IDF + SVM,RoBERTa,microsoft/vscode,19,23,0.6439689563703723,1.0
+within,TF-IDF + SVM,RoBERTa,opencv/opencv,36,31,0.6254068289416483,1.0
+within,TF-IDF + SVM,RoBERTa,tensorflow/tensorflow,15,36,0.0046013097117665325,0.22086286616479356
+within,fastText,SetFit,bitcoin/bitcoin,31,48,0.07116340869529121,1.0
+within,fastText,SetFit,facebook/react,25,32,0.42704285650325524,1.0
+within,fastText,SetFit,microsoft/vscode,25,39,0.10342187831608088,1.0
+within,fastText,SetFit,opencv/opencv,36,54,0.07254953219246177,1.0
+within,fastText,SetFit,tensorflow/tensorflow,32,41,0.34918183817058834,1.0
+within,fastText,RoBERTa,bitcoin/bitcoin,26,42,0.06811867428409976,1.0
+within,fastText,RoBERTa,facebook/react,36,21,0.06273668035582848,1.0
+within,fastText,RoBERTa,microsoft/vscode,26,28,0.8919231511047488,1.0
+within,fastText,RoBERTa,opencv/opencv,32,35,0.8071946913670247,1.0
+within,fastText,RoBERTa,tensorflow/tensorflow,18,52,5.849547318695842e-05,0.002924773659347921
+within,SetFit,RoBERTa,bitcoin/bitcoin,26,25,1.0,1.0
+within,SetFit,RoBERTa,facebook/react,42,20,0.007148733833163066,0.3359904901586641
+within,SetFit,RoBERTa,microsoft/vscode,22,10,0.050102459732443094,1.0
+within,SetFit,RoBERTa,opencv/opencv,45,30,0.10534226887460482,1.0
+within,SetFit,RoBERTa,tensorflow/tensorflow,15,40,0.0010158471941252854,0.04977651251213898
+lopo,TF-IDF + LR,TF-IDF + SVM,bitcoin/bitcoin,3,3,1.0,1.0
+lopo,TF-IDF + LR,TF-IDF + SVM,facebook/react,7,10,0.629058837890625,1.0
+lopo,TF-IDF + LR,TF-IDF + SVM,microsoft/vscode,13,12,1.0,1.0
+lopo,TF-IDF + LR,TF-IDF + SVM,opencv/opencv,3,4,1.0,1.0
+lopo,TF-IDF + LR,TF-IDF + SVM,tensorflow/tensorflow,5,12,0.143463134765625,1.0
+lopo,TF-IDF + LR,fastText,bitcoin/bitcoin,43,25,0.038460053348927506,0.8845812270253326
+lopo,TF-IDF + LR,fastText,facebook/react,29,41,0.18821620302302766,1.0
+lopo,TF-IDF + LR,fastText,microsoft/vscode,53,42,0.30488519070227593,1.0
+lopo,TF-IDF + LR,fastText,opencv/opencv,46,23,0.007620521855025698,0.25147722121584803
+lopo,TF-IDF + LR,fastText,tensorflow/tensorflow,54,30,0.011634454119925825,0.33426587997654084
+lopo,TF-IDF + LR,SetFit,bitcoin/bitcoin,30,51,0.02565435797169624,0.6505550997893758
+lopo,TF-IDF + LR,SetFit,facebook/react,20,57,2.926311069930838e-05,0.0012875768707695688
+lopo,TF-IDF + LR,SetFit,microsoft/vscode,41,53,0.25644234893296985,1.0
+lopo,TF-IDF + LR,SetFit,opencv/opencv,38,38,1.0,1.0
+lopo,TF-IDF + LR,SetFit,tensorflow/tensorflow,42,73,0.004928153852255291,0.17741353868119047
+lopo,TF-IDF + LR,RoBERTa,bitcoin/bitcoin,33,37,0.7202027723528612,1.0
+lopo,TF-IDF + LR,RoBERTa,facebook/react,29,90,1.8572197619267014e-08,9.286098809633507e-07
+lopo,TF-IDF + LR,RoBERTa,microsoft/vscode,24,46,0.011526409654363478,0.33426587997654084
+lopo,TF-IDF + LR,RoBERTa,opencv/opencv,20,45,0.0026263768106840374,0.09980231880599343
+lopo,TF-IDF + LR,RoBERTa,tensorflow/tensorflow,40,58,0.0854105891128045,1.0
+lopo,TF-IDF + SVM,fastText,bitcoin/bitcoin,44,26,0.04139142867391546,0.9106114308261402
+lopo,TF-IDF + SVM,fastText,facebook/react,32,41,0.34918183817058834,1.0
+lopo,TF-IDF + SVM,fastText,microsoft/vscode,55,45,0.36820161732669604,1.0
+lopo,TF-IDF + SVM,fastText,opencv/opencv,49,25,0.007084252673880489,0.24086459091193663
+lopo,TF-IDF + SVM,fastText,tensorflow/tensorflow,54,23,0.0005387801699960486,0.022089986969837994
+lopo,TF-IDF + SVM,SetFit,bitcoin/bitcoin,30,51,0.02565435797169624,0.6505550997893758
+lopo,TF-IDF + SVM,SetFit,facebook/react,20,54,9.612986582365388e-05,0.004133584230417117
+lopo,TF-IDF + SVM,SetFit,microsoft/vscode,41,54,0.21805368187049967,1.0
+lopo,TF-IDF + SVM,SetFit,opencv/opencv,38,37,1.0,1.0
+lopo,TF-IDF + SVM,SetFit,tensorflow/tensorflow,41,65,0.025021349991899068,0.6505550997893758
+lopo,TF-IDF + SVM,RoBERTa,bitcoin/bitcoin,34,38,0.7239481457469141,1.0
+lopo,TF-IDF + SVM,RoBERTa,facebook/react,30,88,8.553538707156113e-08,4.191233966506496e-06
+lopo,TF-IDF + SVM,RoBERTa,microsoft/vscode,25,48,0.009542211425865477,0.2958085542018298
+lopo,TF-IDF + SVM,RoBERTa,opencv/opencv,20,44,0.0036899642765400487,0.1365286782319818
+lopo,TF-IDF + SVM,RoBERTa,tensorflow/tensorflow,40,51,0.294469784568533,1.0
+lopo,fastText,SetFit,bitcoin/bitcoin,30,69,0.00011094036326812598,0.004659495257261291
+lopo,fastText,SetFit,facebook/react,32,57,0.010546897231105523,0.3164069169331657
+lopo,fastText,SetFit,microsoft/vscode,56,79,0.057893891566777794,1.0
+lopo,fastText,SetFit,opencv/opencv,32,55,0.017827552929735955,0.48134392910287077
+lopo,fastText,SetFit,tensorflow/tensorflow,28,83,1.6752020995667599e-07,7.87344986796377e-06
+lopo,fastText,RoBERTa,bitcoin/bitcoin,22,44,0.00921048969455458,0.29473567022574654
+lopo,fastText,RoBERTa,facebook/react,38,87,1.3863036120401227e-05,0.0006238366254180552
+lopo,fastText,RoBERTa,microsoft/vscode,34,67,0.001331825114199613,0.0519411794537849
+lopo,fastText,RoBERTa,opencv/opencv,18,66,1.3328736909323258e-07,6.397793716475164e-06
+lopo,fastText,RoBERTa,tensorflow/tensorflow,17,59,1.3968718113140028e-06,6.425610332044412e-05
+lopo,SetFit,RoBERTa,bitcoin/bitcoin,45,28,0.060370037339928545,1.0
+lopo,SetFit,RoBERTa,facebook/react,24,48,0.006309827313666047,0.22084395597831163
+lopo,SetFit,RoBERTa,microsoft/vscode,31,41,0.2887842804141049,1.0
+lopo,SetFit,RoBERTa,opencv/opencv,14,39,0.0008023308868949641,0.032093235475798565
+lopo,SetFit,RoBERTa,tensorflow/tensorflow,42,29,0.1539127693264563,1.0
